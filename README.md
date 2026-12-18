@@ -352,7 +352,6 @@ Prior versions of Jackett are no longer supported.
  * Das Unerwartete (D-U)
  * DataScene (DS)
  * DaXiangJiao (大香蕉)
- * Deep-Water [![(invite needed)][inviteneeded]](#)
  * Depth Studio
  * DesiGaane (DG) [![(invite needed)][inviteneeded]](#)
  * DesiTorrents
@@ -899,7 +898,7 @@ For legacy ARM systems.
 2. Install libcurl:
    - Debian/Ubuntu: `apt-get install libcurl4-openssl-dev`
    - Redhat/Fedora: `yum install libcurl-devel`
-   - For other distributions, see the [Curl documentation](http://curl.haxx.se/dlwiz/?type=devel)
+   - For other distributions, see the [curl download page](https://curl.se/download.html)
 
 3. Download and extract the latest `Jackett.Binaries.Mono.tar.gz` from the [releases page](https://github.com/Jackett/Jackett/releases/latest)
 
