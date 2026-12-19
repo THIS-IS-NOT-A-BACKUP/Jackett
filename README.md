@@ -161,7 +161,6 @@ Prior versions of Jackett are no longer supported.
  * TorrentDownload
  * TorrentGalaxyClone
  * TorrentKitty
- * TorrentProject2
  * Torrents.csv
  * Torrentsome (토렌트썸)
  * Torrenttip (토렌트팁)
@@ -238,7 +237,6 @@ Prior versions of Jackett are no longer supported.
  * themixingbowl (TMB)
  * Toloka
  * TorrentMasters
- * TR4KER
  * TrahT
  * TribalMixes
  * UATorrent
